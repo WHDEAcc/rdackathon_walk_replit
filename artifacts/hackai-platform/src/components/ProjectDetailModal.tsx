@@ -1,8 +1,9 @@
 import { useEffect, useRef } from "react";
+import { useTranslation } from "react-i18next";
 import {
   X, Github, Trophy, Lightbulb, Layers, Users, Clock,
-  Target, ChevronRight, Cpu, Database, Globe, Smartphone,
-  Zap, BookOpen, Star, Award, TrendingUp
+  Target, ChevronRight, Cpu, Database, Globe,
+  Star, Award, TrendingUp
 } from "lucide-react";
 
 const FONT = "'Space Grotesk', sans-serif";
@@ -58,13 +59,15 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
     return () => window.removeEventListener("keydown", handleKey);
   }, [onClose]);
 
+  const { t } = useTranslation();
+
   if (!project) return null;
 
   const stackSections = [
-    { label: "Frontend", items: project.stack.frontend, icon: <Globe className="w-3.5 h-3.5" />, color: "cyan" },
-    { label: "Backend", items: project.stack.backend, icon: <Database className="w-3.5 h-3.5" />, color: "violet" },
-    { label: "AI / ML", items: project.stack.ai, icon: <Cpu className="w-3.5 h-3.5" />, color: "amber" },
-    { label: "Infrastructure", items: project.stack.infra, icon: <Layers className="w-3.5 h-3.5" />, color: "emerald" },
+    { label: t("modal.frontend"), items: project.stack.frontend, icon: <Globe className="w-3.5 h-3.5" />, color: "cyan" },
+    { label: t("modal.backend"), items: project.stack.backend, icon: <Database className="w-3.5 h-3.5" />, color: "violet" },
+    { label: t("modal.aiml"), items: project.stack.ai, icon: <Cpu className="w-3.5 h-3.5" />, color: "amber" },
+    { label: t("modal.infra"), items: project.stack.infra, icon: <Layers className="w-3.5 h-3.5" />, color: "emerald" },
   ];
 
   const colorMap: Record<string, { bg: string; text: string; border: string }> = {
@@ -120,11 +123,11 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
                 </div>
                 <div className="flex items-center gap-2 text-xs text-slate-600">
                   <Users className="w-3.5 h-3.5" />
-                  <span>{project.teamSize} members</span>
+                  <span>{project.teamSize} {t("modal.members")}</span>
                 </div>
                 <div className="flex items-center gap-2 text-xs text-slate-600">
                   <Clock className="w-3.5 h-3.5" />
-                  <span>Built in {project.buildTime}</span>
+                  <span>{t("modal.builtIn")} {project.buildTime}</span>
                 </div>
               </div>
             </div>
@@ -145,7 +148,7 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
                 <div className="w-8 h-8 rounded-lg bg-amber-500/10 border border-amber-500/15 flex items-center justify-center">
                   <Trophy className="w-4 h-4 text-amber-500" />
                 </div>
-                <h3 className="text-lg font-bold text-white" style={{ fontFamily: FONT }}>Why It Won</h3>
+                <h3 className="text-lg font-bold text-white" style={{ fontFamily: FONT }}>{t("modal.whyItWon")}</h3>
               </div>
               <p className="text-slate-400 leading-relaxed pl-11">{project.whyItWon}</p>
             </div>
@@ -156,7 +159,7 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
                 <div className="w-8 h-8 rounded-lg bg-cyan-500/10 border border-cyan-500/15 flex items-center justify-center">
                   <Target className="w-4 h-4 text-cyan-400" />
                 </div>
-                <h3 className="text-lg font-bold text-white" style={{ fontFamily: FONT }}>Problem Solved</h3>
+                <h3 className="text-lg font-bold text-white" style={{ fontFamily: FONT }}>{t("modal.problemSolved")}</h3>
               </div>
               <p className="text-slate-400 leading-relaxed pl-11">{project.problemSolved}</p>
             </div>
@@ -167,7 +170,7 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
                 <div className="w-8 h-8 rounded-lg bg-violet-500/10 border border-violet-500/15 flex items-center justify-center">
                   <Layers className="w-4 h-4 text-violet-400" />
                 </div>
-                <h3 className="text-lg font-bold text-white" style={{ fontFamily: FONT }}>Architecture</h3>
+                <h3 className="text-lg font-bold text-white" style={{ fontFamily: FONT }}>{t("modal.architecture")}</h3>
               </div>
               <p className="text-slate-400 leading-relaxed pl-11">{project.architecture}</p>
             </div>
@@ -178,7 +181,7 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
                 <div className="w-8 h-8 rounded-lg bg-emerald-500/10 border border-emerald-500/15 flex items-center justify-center">
                   <Cpu className="w-4 h-4 text-emerald-400" />
                 </div>
-                <h3 className="text-lg font-bold text-white" style={{ fontFamily: FONT }}>Tech Stack</h3>
+                <h3 className="text-lg font-bold text-white" style={{ fontFamily: FONT }}>{t("modal.techStack")}</h3>
               </div>
               <div className="grid md:grid-cols-2 gap-4 pl-11">
                 {stackSections.map((section) => {
@@ -209,16 +212,16 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
                 <div className="w-8 h-8 rounded-lg bg-amber-500/10 border border-amber-500/15 flex items-center justify-center">
                   <Lightbulb className="w-4 h-4 text-amber-400" />
                 </div>
-                <h3 className="text-lg font-bold text-white" style={{ fontFamily: FONT }}>Key Takeaways</h3>
+                <h3 className="text-lg font-bold text-white" style={{ fontFamily: FONT }}>{t("modal.takeaways")}</h3>
               </div>
               <div className="space-y-4 pl-11">
-                {project.takeaways.map((t, i) => (
+                {project.takeaways.map((item, i) => (
                   <div key={i} className="bg-white/[0.015] border border-white/[0.04] rounded-xl p-5">
                     <div className="flex items-start gap-3">
                       <span className="text-xs text-cyan-500/50 font-mono mt-0.5 shrink-0">{String(i + 1).padStart(2, "0")}</span>
                       <div>
-                        <h4 className="text-sm font-semibold text-white mb-1">{t.title}</h4>
-                        <p className="text-xs text-slate-500 leading-relaxed">{t.detail}</p>
+                        <h4 className="text-sm font-semibold text-white mb-1">{item.title}</h4>
+                        <p className="text-xs text-slate-500 leading-relaxed">{item.detail}</p>
                       </div>
                     </div>
                   </div>
@@ -232,7 +235,7 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
                 <div className="w-8 h-8 rounded-lg bg-cyan-500/10 border border-cyan-500/15 flex items-center justify-center">
                   <TrendingUp className="w-4 h-4 text-cyan-400" />
                 </div>
-                <h3 className="text-lg font-bold text-white" style={{ fontFamily: FONT }}>If You're Building Something Similar</h3>
+                <h3 className="text-lg font-bold text-white" style={{ fontFamily: FONT }}>{t("modal.hackathonTips")}</h3>
               </div>
               <ul className="space-y-3">
                 {project.hackathonTips.map((tip, i) => (
@@ -253,13 +256,13 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
                 className="flex items-center gap-2.5 h-12 px-6 bg-white text-[#080812] rounded-xl text-sm font-semibold hover:bg-slate-200 transition-colors"
               >
                 <Github className="w-4 h-4" />
-                View Source on GitHub
+                {t("modal.viewGithub")}
               </a>
               <button
                 onClick={onClose}
                 className="flex items-center gap-2 h-12 px-6 bg-white/[0.03] border border-white/[0.06] text-slate-400 rounded-xl text-sm hover:text-white hover:border-white/[0.1] transition-colors"
               >
-                Back to Projects
+                {t("modal.back")}
               </button>
             </div>
 
