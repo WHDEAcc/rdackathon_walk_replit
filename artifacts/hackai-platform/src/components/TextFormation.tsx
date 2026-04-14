@@ -7,6 +7,7 @@ interface TextFormationProps {
 }
 
 function sampleTextPixels(text1: string, text2: string, cw: number, ch: number, density: number) {
+  if (cw <= 0 || ch <= 0) return [];
   const c = document.createElement("canvas");
   c.width = cw;
   c.height = ch;
@@ -50,8 +51,9 @@ export function TextFormation({ className = "", onComplete }: TextFormationProps
       let sparkles: { x: number; y: number; life: number; ml: number; vx: number; vy: number }[] = [];
 
       p.setup = () => {
-        w = containerRef.current!.offsetWidth;
-        h = containerRef.current!.offsetHeight;
+        const el = containerRef.current;
+        w = (el ? el.offsetWidth || el.clientWidth : 0) || window.innerWidth;
+        h = (el ? el.offsetHeight || el.clientHeight : 0) || window.innerHeight;
         p.pixelDensity(1);
         const c = p.createCanvas(w, h);
         c.style("display", "block");
@@ -178,9 +180,10 @@ export function TextFormation({ className = "", onComplete }: TextFormationProps
       };
 
       p.windowResized = () => {
-        if (!containerRef.current) return;
-        w = containerRef.current.offsetWidth;
-        h = containerRef.current.offsetHeight;
+        const el = containerRef.current;
+        w = (el ? el.offsetWidth || el.clientWidth : 0) || window.innerWidth;
+        h = (el ? el.offsetHeight || el.clientHeight : 0) || window.innerHeight;
+        if (w <= 0 || h <= 0) return;
         p.resizeCanvas(w, h);
         t0 = p.millis();
         build();
