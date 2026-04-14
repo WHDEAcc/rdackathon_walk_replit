@@ -25,7 +25,9 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **Hero**: `TextFormation.tsx` — particles start scattered, spiral and converge into "AI Hackathon" text over 10 seconds using p5.js v2.2.3. Nav + below-fold content hidden until formation completes.
 - **p5.js Components**: TextFormation (hero), InteractiveConstellations (projects bg), WaveMesh (section dividers), OrbitalRings (learn section), ParticleNetwork (CTA bg)
 - **p5.js v2 Notes**: Instance mode via `new p5(sketch, container)`. Text pixel sampling uses native `document.createElement('canvas')` (not p5's createGraphics) for reliability. The screenshot tool refreshes the page on each capture, resetting animations.
-- **Features**: Numbered project list with hover-reveal takeaways, scroll-triggered fade-in animations, 6 featured projects with real GitHub links, events grid, newsletter CTA
+- **Features**: Numbered project list with hover-reveal takeaways, scroll-triggered fade-in animations, 6 featured projects with detail modals, events grid, newsletter CTA
+- **Project Detail Modals**: `ProjectDetailModal.tsx` — full-screen overlay with sections for Why It Won, Problem Solved, Architecture, Tech Stack (4 categories: Frontend/Backend/AI/Infra), 5 Key Takeaways, Hackathon Tips, Key Metrics. Opened by clicking project rows, closed via X/Escape/overlay click.
+- **Project Data**: Each project has ~15 fields including tagline, whyItWon, problemSolved, architecture, stack (frontend/backend/ai/infra arrays), takeaways (5 items with title+detail), hackathonTips (5 items), metrics (4 items), teamSize, buildTime
 - **GitHub Links**: MedVision→nnUNet, ClimateOS→earthengine-api, LinguaFlow→mediapipe, CodeMentor→tree-sitter, NeuralFarm→ultralytics, SafeRoute→neo4j
 
 ### Canvas / Mockup Sandbox (`artifacts/mockup-sandbox`)
