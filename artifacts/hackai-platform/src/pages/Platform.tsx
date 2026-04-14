@@ -6,11 +6,13 @@ import {
   BookOpen, Lightbulb, CheckCircle2, Layers, X,
   ChevronRight, Cpu, FlaskConical, Rocket
 } from "lucide-react";
+import { ParticleNetwork } from "@/components/ParticleNetwork";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { Dialog, DialogContent } from "@/components/ui/dialog";
+import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
+import { VisuallyHidden } from "@radix-ui/react-visually-hidden";
 import { ScrollArea } from "@/components/ui/scroll-area";
 
 interface Project {
@@ -72,7 +74,7 @@ const FEATURED_PROJECTS: Project[] = [
     team: "Team Synapse (4 members)",
     institution: "Stanford University / MIT",
     prize: "$20,000",
-    github: "https://github.com",
+    github: "https://github.com/MIC-DKFZ/nnUNet",
   },
   {
     id: 2,
@@ -111,7 +113,7 @@ const FEATURED_PROJECTS: Project[] = [
     team: "EcoLogic Crew (3 members)",
     institution: "ETH Zurich",
     prize: "€15,000",
-    github: "https://github.com",
+    github: "https://github.com/google/earthengine-api",
   },
   {
     id: 3,
@@ -150,7 +152,7 @@ const FEATURED_PROJECTS: Project[] = [
     team: "FlowSign Team (5 members)",
     institution: "Georgia Tech / UC Berkeley",
     prize: "$25,000",
-    github: "https://github.com",
+    github: "https://github.com/google-ai-edge/mediapipe",
   },
   {
     id: 4,
@@ -189,7 +191,7 @@ const FEATURED_PROJECTS: Project[] = [
     team: "MindBridge Team (3 members)",
     institution: "Carnegie Mellon University",
     prize: "$15,000",
-    github: "https://github.com",
+    github: "https://github.com/openai/openai-cookbook",
   },
   {
     id: 5,
@@ -228,7 +230,7 @@ const FEATURED_PROJECTS: Project[] = [
     team: "GreenGrid Team (4 members)",
     institution: "Wageningen University",
     prize: "$30,000",
-    github: "https://github.com",
+    github: "https://github.com/ultralytics/ultralytics",
   },
   {
     id: 6,
@@ -267,7 +269,7 @@ const FEATURED_PROJECTS: Project[] = [
     team: "PathFinder Team (4 members)",
     institution: "Texas A&M / FEMA Innovation Lab",
     prize: "$40,000",
-    github: "https://github.com",
+    github: "https://github.com/neo4j/neo4j",
   },
   {
     id: 7,
@@ -306,7 +308,7 @@ const FEATURED_PROJECTS: Project[] = [
     team: "DevSage Team (3 members)",
     institution: "University of Waterloo",
     prize: "$50,000",
-    github: "https://github.com",
+    github: "https://github.com/tree-sitter/tree-sitter",
   },
   {
     id: 8,
@@ -345,7 +347,7 @@ const FEATURED_PROJECTS: Project[] = [
     team: "BioLens Team (4 members)",
     institution: "Johns Hopkins University",
     prize: "$35,000",
-    github: "https://github.com",
+    github: "https://github.com/apple/coremltools",
   },
 ];
 
@@ -391,7 +393,10 @@ const TRACK_COLORS: Record<string, string> = {
 function ProjectModal({ project, onClose }: { project: Project; onClose: () => void }) {
   return (
     <Dialog open onOpenChange={(open) => { if (!open) onClose(); }}>
-      <DialogContent className="max-w-3xl p-0 bg-[#0a1122] border-slate-700/60 overflow-hidden max-h-[90vh] flex flex-col">
+      <DialogContent className="max-w-3xl p-0 bg-[#0a1122] border-slate-700/60 overflow-hidden max-h-[90vh] flex flex-col" aria-describedby={undefined}>
+        <VisuallyHidden>
+          <DialogTitle>{project.title}</DialogTitle>
+        </VisuallyHidden>
         {/* Header */}
         <div className="relative shrink-0">
           {project.image ? (
@@ -526,9 +531,11 @@ function ProjectModal({ project, onClose }: { project: Project; onClose: () => v
 
             {/* Actions */}
             <section className="flex gap-3 pt-2 pb-2">
-              <Button className="flex-1 bg-cyan-500 hover:bg-cyan-400 text-slate-900 font-semibold gap-2">
-                <Github className="w-4 h-4" /> View on GitHub
-              </Button>
+              <a href={project.github} target="_blank" rel="noopener noreferrer" className="flex-1">
+                <Button className="w-full bg-cyan-500 hover:bg-cyan-400 text-slate-900 font-semibold gap-2">
+                  <Github className="w-4 h-4" /> View on GitHub
+                </Button>
+              </a>
               <Button variant="outline" className="flex-1 border-slate-700 text-slate-300 hover:text-white hover:bg-slate-800 gap-2">
                 <ExternalLink className="w-4 h-4" /> Live Demo
               </Button>
@@ -593,7 +600,7 @@ export function Platform() {
         <div className="absolute inset-0 z-0">
           <img src="/images/hero-bg.png" alt="Futuristic AI lab" className="w-full h-full object-cover opacity-20" />
           <div className="absolute inset-0 bg-gradient-to-b from-[#060b14]/50 via-[#060b14]/80 to-[#060b14]" />
-          <div className="absolute inset-0 opacity-40" style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg width='20' height='20' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='2' cy='2' r='1' fill='rgba(255,255,255,0.04)'/%3E%3C/svg%3E")` }} />
+          <ParticleNetwork className="z-[1] opacity-60" />
         </div>
         <div className="max-w-7xl mx-auto px-6 relative z-10 flex flex-col items-center text-center">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-semibold mb-8">
