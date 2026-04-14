@@ -572,7 +572,7 @@ export function Platform() {
           <div className="flex items-center gap-2">
             <Zap className="w-6 h-6 text-cyan-400" />
             <span className="font-bold text-xl tracking-tight text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-              HackAI<span className="text-cyan-400">.</span>
+              RDathon Walk<span className="text-cyan-400">.</span>
             </span>
           </div>
           <div className="hidden md:flex items-center gap-8 text-sm font-medium">
@@ -909,7 +909,7 @@ export function Platform() {
             <div className="flex items-center gap-2">
               <Zap className="w-5 h-5 text-slate-600" />
               <span className="font-bold text-xl tracking-tight text-slate-400" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-                HackAI<span className="text-slate-700">.</span>
+                RDathon Walk<span className="text-slate-700">.</span>
               </span>
             </div>
             <div className="flex items-center gap-6">
@@ -919,7 +919,7 @@ export function Platform() {
             </div>
           </div>
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-600 border-t border-slate-800/60 pt-8">
-            <p>© 2026 HackAI Learning Platform. All rights reserved.</p>
+            <p>© 2026 RDathon Walk. All rights reserved.</p>
             <div className="flex items-center gap-6">
               <a href="#" className="hover:text-slate-300 transition-colors">Privacy Policy</a>
               <a href="#" className="hover:text-slate-300 transition-colors">Terms of Service</a>
