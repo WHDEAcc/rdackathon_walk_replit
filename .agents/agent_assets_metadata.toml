@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "nRmNdgMHPmtw61eJSAyJu"
+uri = "file://artifacts/mockup-sandbox/public/images/hero-bg.png"
+type = "image"
+title = "Futuristic tech lab hero background"
+
+[[generated]]
+id = "0QeJxoC1eEvtoJWk-blYo"
+uri = "file://artifacts/mockup-sandbox/public/images/project-medvision.png"
+type = "image"
+title = "MedVision AI project card"
+
+[[generated]]
+id = "RmhV2bxpbH4mMWtGYf2D3"
+uri = "file://artifacts/mockup-sandbox/public/images/project-climateos.png"
+type = "image"
+title = "ClimateOS project card"
+
+[[generated]]
+id = "WLwBwhvEhIDUq032oTDDw"
+uri = "file://artifacts/mockup-sandbox/public/images/project-linguaflow.png"
+type = "image"
+title = "LinguaFlow project card"
