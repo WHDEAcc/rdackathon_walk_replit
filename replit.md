@@ -18,12 +18,15 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 
 ## Artifacts
 
-### HackAI Learning Platform (`artifacts/hackai-platform`)
+### RDathon Walk — AI Hackathon Learning Platform (`artifacts/hackai-platform`)
 - **Type**: react-vite, preview at `/`
-- **Purpose**: AI Hackathon Learning Platform showcasing 2025–2026 winning projects
-- **Theme**: Dark navy/slate with electric cyan + violet accents, Space Grotesk + Inter fonts
-- **Features**: Project search/filter, 8 featured projects with images, category browsing, learning path, teams spotlight, upcoming events, newsletter CTA
-- **Images**: `/public/images/` — hero-bg.png, project-medvision.png, project-climateos.png, project-linguaflow.png
+- **Purpose**: Minimalist AI Hackathon Learning Platform with stunning p5.js interactive visuals
+- **Theme**: Dark #080812 bg, cyan-400/violet accents, Space Grotesk (headings) + Inter (body) loaded via Google Fonts
+- **Hero**: `TextFormation.tsx` — particles start scattered, spiral and converge into "AI Hackathon" text over 10 seconds using p5.js v2.2.3. Nav + below-fold content hidden until formation completes.
+- **p5.js Components**: TextFormation (hero), InteractiveConstellations (projects bg), WaveMesh (section dividers), OrbitalRings (learn section), ParticleNetwork (CTA bg)
+- **p5.js v2 Notes**: Instance mode via `new p5(sketch, container)`. Text pixel sampling uses native `document.createElement('canvas')` (not p5's createGraphics) for reliability. The screenshot tool refreshes the page on each capture, resetting animations.
+- **Features**: Numbered project list with hover-reveal takeaways, scroll-triggered fade-in animations, 6 featured projects with real GitHub links, events grid, newsletter CTA
+- **GitHub Links**: MedVision→nnUNet, ClimateOS→earthengine-api, LinguaFlow→mediapipe, CodeMentor→tree-sitter, NeuralFarm→ultralytics, SafeRoute→neo4j
 
 ### Canvas / Mockup Sandbox (`artifacts/mockup-sandbox`)
 - **Type**: mockup-sandbox, preview at `/__mockup`
