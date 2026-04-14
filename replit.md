@@ -16,6 +16,19 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+### HackAI Learning Platform (`artifacts/hackai-platform`)
+- **Type**: react-vite, preview at `/`
+- **Purpose**: AI Hackathon Learning Platform showcasing 2025–2026 winning projects
+- **Theme**: Dark navy/slate with electric cyan + violet accents, Space Grotesk + Inter fonts
+- **Features**: Project search/filter, 8 featured projects with images, category browsing, learning path, teams spotlight, upcoming events, newsletter CTA
+- **Images**: `/public/images/` — hero-bg.png, project-medvision.png, project-climateos.png, project-linguaflow.png
+
+### Canvas / Mockup Sandbox (`artifacts/mockup-sandbox`)
+- **Type**: mockup-sandbox, preview at `/__mockup`
+- **Purpose**: UI design canvas for prototyping components before graduating to a real artifact
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages
