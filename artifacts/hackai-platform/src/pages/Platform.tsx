@@ -126,6 +126,123 @@ const PROJECTS_STATIC: Array<{
       { label: "Road Segments", value: "50k" },
     ],
   },
+  {
+    id: 7, stars: 0, github: "#", prize: "¥200k",
+    teamSize: 4, buildTime: "48 hours",
+    stack: {
+      frontend: ["Color LCD UI", "Chord Diagram Renderer"],
+      backend: ["Embedded Firmware (MCU)"],
+      ai: ["Gesture Recognition ML", "Capacitive String Sensing"],
+      infra: ["Custom PCB", "Nintendo Switch Joystick", "Real Guitar Strings"],
+    },
+    metrics: [
+      { label: "Prize", value: "¥200,000" },
+      { label: "Build Time", value: "48 hours" },
+      { label: "Lead Dev Age", value: "22 yrs old" },
+    ],
+  },
+  {
+    id: 8, stars: 0, github: "#", prize: "¥50k",
+    teamSize: 2, buildTime: "48 hours",
+    stack: {
+      frontend: [],
+      backend: ["Embedded C / Python"],
+      ai: ["EEG Signal Processing", "EMG Classification Model"],
+      infra: ["EEG Headband", "EMG Electrodes", "Motorized Wheelchair"],
+    },
+    metrics: [
+      { label: "Control Actions", value: "3 (forward / turn / stop)" },
+      { label: "Signal Sources", value: "EEG + EMG" },
+      { label: "Team Size", value: "2 people" },
+    ],
+  },
+  {
+    id: 9, stars: 0, github: "#", prize: "¥50k",
+    teamSize: 4, buildTime: "48 hours",
+    stack: {
+      frontend: ["Mobile Swipe Feed (TikTok-style)"],
+      backend: ["Face Detection Pipeline", "Image Processing"],
+      ai: ["Generative Diffusion Model", "Face Alignment", "Swipe Recommendation Layer"],
+      infra: [],
+    },
+    metrics: [
+      { label: "UX Model", value: "Infinite swipe feed" },
+      { label: "Personalization", value: "Learns from swipes" },
+      { label: "Output", value: "Style on your own face" },
+    ],
+  },
+  {
+    id: 10, stars: 0, github: "#", prize: "¥30k",
+    teamSize: 3, buildTime: "48 hours",
+    stack: {
+      frontend: ["Adaptive Overlay UI"],
+      backend: ["Intent Inference Engine"],
+      ai: ["Intent Recognition Model", "Context Prediction Layer"],
+      infra: [],
+    },
+    metrics: [
+      { label: "Paradigm", value: "Features find users" },
+      { label: "Integration", value: "Works on existing apps" },
+    ],
+  },
+  {
+    id: 11, stars: 0, github: "#", prize: "¥20k",
+    teamSize: 2, buildTime: "48 hours",
+    stack: {
+      frontend: ["Browser-based Editor"],
+      backend: ["Linux OS via WebAssembly"],
+      ai: ["AI Layout & Content Generator"],
+      infra: ["100% local — no cloud"],
+    },
+    metrics: [
+      { label: "Runtime", value: "Linux in browser" },
+      { label: "Cloud Deps", value: "Zero" },
+      { label: "Team", value: "2 people" },
+    ],
+  },
+  {
+    id: 12, stars: 0, github: "#", prize: "¥30k",
+    teamSize: 3, buildTime: "48 hours",
+    stack: {
+      frontend: ["Embedded Display"],
+      backend: ["WiFi Embedded System"],
+      ai: ["LLM Fortune Generator"],
+      infra: ["Thermal Printer Module", "Custom Enclosure"],
+    },
+    metrics: [
+      { label: "Output", value: "Printed fortune cards" },
+      { label: "Interaction", value: "Physical buttons + touch" },
+    ],
+  },
+  {
+    id: 13, stars: 0, github: "#", prize: "¥20k",
+    teamSize: 5, buildTime: "48 hours",
+    stack: {
+      frontend: [],
+      backend: ["Robotics Firmware"],
+      ai: ["Computer Vision (head tracking)"],
+      infra: ["Robotic Arm", "Tool Heads: blow dryer / shaver / brush"],
+    },
+    metrics: [
+      { label: "Functions", value: "3-in-1 bathroom tasks" },
+      { label: "Time Saved", value: "15–30 min daily" },
+    ],
+  },
+  {
+    id: 14, stars: 0, github: "#", prize: "Special",
+    teamSize: 4, buildTime: "< 24 hours",
+    stack: {
+      frontend: [],
+      backend: ["Multi-agent Coordinator"],
+      ai: ["LLM Content Analysis", "Engagement Pattern Recognition", "Multi-agent Architecture"],
+      infra: [],
+    },
+    metrics: [
+      { label: "Build Time", value: "< 24 hours" },
+      { label: "Avg Team Age", value: "13.5 years old" },
+      { label: "Architecture", value: "Multi-agent system" },
+    ],
+  },
 ];
 
 function useScrollY() {

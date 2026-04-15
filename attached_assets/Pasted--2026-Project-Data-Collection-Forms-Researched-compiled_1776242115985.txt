@@ -1,0 +1,530 @@
+# 2026 小红书黑客松巅峰赛 — Project Data Collection Forms
+# Researched & compiled: April 15, 2026
+
+---
+
+## FORM 1: GRAND PRIZE WINNER (全场大奖)
+
+### PROJECT BASICS
+- **Project Name (English):** Pocket Guitar PG-2
+- **Project Name (Chinese):** 口袋卡片吉他 PG-2
+- **One-line tagline (English):** A credit-card-sized smart guitar that fits in your pocket — combining gesture sensing with a color screen and real strings to let anyone play music anywhere.
+- **One-line tagline (Chinese):** 一把放进口袋的卡片吉他——将遥感技术、彩色屏幕与六根真弦融合，让任何人随时随地弹奏音乐。
+- **Prize / Award:** 🥇 Grand Prize (全场大奖) — ¥200,000 + WAIC 2026 keynote speaking slot
+- **Team Size:** 4
+- **Team Name:** DAIZY (叶博文 / 刘孟乔 / 陈容贤 / 高雪丹)
+- **Build Time:** 48 hours
+- **GitHub URL:** [Not publicly reported — likely Private]
+- **GitHub Stars:** 0
+- **Hackathon name:** 2026 小红书黑客松巅峰赛
+
+### TECH STACK
+- **AI/ML models or APIs used:** [Not publicly disclosed — likely gesture-recognition ML model for string/fret sensing]
+- **Backend language / framework:** [Not publicly disclosed]
+- **Frontend framework:** Embedded firmware; onboard color display UI
+- **Database:** —
+- **Infrastructure / Cloud:** —
+- **Other tools:** Repurposed Nintendo Switch joystick for strum control; custom PCB; 6-string capacitive touch sensing
+
+### METRICS
+- **Metric 1 label:** Form Factor
+- **Metric 1 value:** Phone-sized (credit-card form factor)
+- **Metric 2 label:** Build Time
+- **Metric 2 value:** 48 hours from zero to playable demo
+- **Metric 3 label:** Lead Developer Age
+- **Metric 3 value:** 22 years old (叶博文)
+
+### NARRATIVE
+- **Why did this project win / stand out?**
+  Pocket Guitar fused music, hardware, and remote-sensing tech in a way no one in the room expected. The team combined a joystick salvaged from a Switch controller, six real strings, and a color display into a credit-card-sized device that actually produced recognizable guitar sounds. Judges cited the sheer audacity of building functional smart hardware from scratch in 48 hours as the deciding factor — it was the only project that made the entire audience cheer during the live demo.
+
+- **What problem does it solve?**
+  Learning guitar requires a full-sized instrument, which is expensive, bulky, and intimidating for beginners. Pocket Guitar removes the physical and financial barriers — it's small enough to carry in a pocket, cheap to produce, and uses an intuitive interface so even non-musicians can start playing immediately. It targets Gen-Z and casual music enthusiasts who want to experiment with guitar without commitment.
+
+- **How is it architected?**
+  The hardware consists of a custom PCB with six capacitive-touch string sensors, a repurposed Switch joystick for strumming gestures, and a small color LCD for visual feedback (chord shapes, tuning). An onboard microcontroller processes touch + gesture input in real-time and synthesizes audio output. The screen UI shows chord diagrams and finger placement guides.
+
+### KEY TAKEAWAYS
+1. **Title:** Hardware hacks beat software polish
+   **Detail:** In a sea of software AI demos, a tangible physical product that the audience can see and hear instantly stood out. Physical presence creates emotional impact that a screen demo cannot match.
+
+2. **Title:** Repurpose existing components creatively
+   **Detail:** Rather than designing custom input hardware from scratch, the team cannibalized a Switch joystick — saving hours of design time and producing a familiar, reliable tactile feel.
+
+3. **Title:** Age is irrelevant in the AI era
+   **Detail:** The 22-year-old lead developer and his team outperformed seasoned engineers. The hackathon proved that domain passion (music) + AI-era tools can trump years of professional experience.
+
+### HACKATHON TIPS
+1. If you're doing hardware at a hackathon, bring a soldering iron AND spare components — you will break things at 3 AM.
+2. Cannibalize existing consumer electronics for parts (game controllers, old phones) instead of waiting for custom components.
+3. Make your demo visceral — if people can hear it, touch it, or feel it, you've already won half the battle.
+
+---
+
+## FORM 2: HARDWARE TRACK — 1ST PLACE (硬件赛道一等奖)
+
+### PROJECT BASICS
+- **Project Name (English):** Brain-Controlled Wheelchair
+- **Project Name (Chinese):** 脑控轮椅
+- **One-line tagline (English):** A wheelchair controlled by brainwaves and muscle signals, built by a developer who is himself a wheelchair user — giving paralyzed individuals the power to move again with thought alone.
+- **One-line tagline (Chinese):** 由轮椅使用者亲手打造的脑电波+肌电控制轮椅——让瘫痪者用最微弱的信号重新与世界连接。
+- **Prize / Award:** 🥇 Hardware Track 1st Place (硬件赛道一等奖) — ¥50,000
+- **Team Size:** 2
+- **Team Name:** 香菇肥牛 (王宁 "肥牛" / Mira "香菇")
+- **Build Time:** 48 hours
+- **GitHub URL:** [Not publicly reported — likely Private]
+- **GitHub Stars:** 0
+- **Hackathon name:** 2026 小红书黑客松巅峰赛
+
+### TECH STACK
+- **AI/ML models or APIs used:** EEG (brainwave) signal processing model; EMG (muscle-electric) signal classification
+- **Backend language / framework:** [Not publicly disclosed — likely embedded C/Python for signal processing]
+- **Frontend framework:** —
+- **Database:** —
+- **Infrastructure / Cloud:** —
+- **Other tools:** EEG headband sensor; EMG electrodes; motorized wheelchair base; custom "Golden Cudgel" (金箍棒) shaped headband design
+
+### METRICS
+- **Metric 1 label:** Control Inputs
+- **Metric 1 value:** 3 core actions (forward, backward, turn) via brain+muscle signals
+- **Metric 2 label:** Developer Background
+- **Metric 2 value:** Developer survived 2 episodes of severe paralysis
+- **Metric 3 label:** Team Composition
+- **Metric 3 value:** 2 people — wheelchair user + web novelist turned hardware developer
+
+### NARRATIVE
+- **Why did this project win / stand out?**
+  The brain-controlled wheelchair won because the developer IS the user. 王宁 (known as "肥牛") experienced two episodes of severe paralysis himself. He designed the control system to work with the weakest possible signals — just focused thought combined with tiny head-muscle movements — so that even severely disabled users could operate it. The "Golden Cudgel" headband design added a layer of cultural storytelling (Sun Wukong breaking free) that deeply moved judges and audience alike.
+
+- **What problem does it solve?**
+  Traditional powered wheelchairs require hand/arm dexterity that many paralyzed users simply don't have. This project targets people with severe motor disabilities (quadriplegia, advanced ALS, post-stroke paralysis) who cannot operate a joystick. By using brainwave and facial-muscle signals, it gives these users a path to independent mobility and, ultimately, rehabilitation.
+
+- **How is it architected?**
+  An EEG headband captures brainwave patterns while EMG sensors detect micro-movements of head/facial muscles. These two signal streams are fused and classified by an on-device ML model into a simplified command set (forward, backward, left, right, stop). The commands are transmitted to the wheelchair's motor controller. The system was deliberately over-simplified — reducing dozens of possible EEG states to just a few reliable actions — to maximize accessibility.
+
+### KEY TAKEAWAYS
+1. **Title:** "I am the user" is the strongest product insight
+   **Detail:** The most impactful hackathon projects come from developers solving their own pain. No amount of user research can substitute for lived experience with a problem.
+
+2. **Title:** Simplify ruthlessly for accessibility
+   **Detail:** The team reduced complex brain-computer interface control to just 3 reliable actions. In accessibility tech, fewer features = more usable product.
+
+3. **Title:** Storytelling matters as much as technology
+   **Detail:** The "Golden Cudgel" framing — a paralyzed person building their own freedom tool — transformed a technical demo into an emotional narrative that judges couldn't forget.
+
+### HACKATHON TIPS
+1. If you're building assistive tech, test with real users (ideally yourself) — simulated disabilities never capture the actual constraints.
+2. Reduce your control inputs to the absolute minimum that's still useful. "Works reliably with 3 commands" beats "works sometimes with 20."
+3. Give your project a story, not just a spec sheet — judges remember narratives, not feature lists.
+
+---
+
+## FORM 3: SOFTWARE TRACK — 1ST PLACE (软件赛道一等奖)
+
+### PROJECT BASICS
+- **Project Name (English):** Chic Chic
+- **Project Name (Chinese):** Chic Chic
+- **One-line tagline (English):** A "TikTok for hairstyles" — AI generates unlimited personalized hairstyle options on YOUR face, making it easy to communicate with your barber and finally get the cut you actually want.
+- **One-line tagline (Chinese):** 一款越刷越懂你的"发型TikTok"——AI为你无限生成专属发型Vibe，从"头"开始成为你的完美造型助理。
+- **Prize / Award:** 🥇 Software Track 1st Place (软件赛道一等奖) — ¥50,000
+- **Team Size:** 4
+- **Team Name:** ~ 当理发遇到 Token 上限 ~ (余亮 / 洪沐天 / 贺泽邦 / 林诗逸)
+- **Build Time:** 48 hours
+- **GitHub URL:** [Not publicly reported — likely Private]
+- **GitHub Stars:** 0
+- **Hackathon name:** 2026 小红书黑客松巅峰赛
+
+### TECH STACK
+- **AI/ML models or APIs used:** Image generation model (likely Stable Diffusion or similar) for hairstyle rendering on user photos; face detection/alignment model; recommendation algorithm for style matching
+- **Backend language / framework:** [Not publicly disclosed]
+- **Frontend framework:** Mobile-first swipeable UI (TikTok-style infinite scroll)
+- **Database:** [Not publicly disclosed]
+- **Infrastructure / Cloud:** [Not publicly disclosed]
+- **Other tools:** —
+
+### METRICS
+- **Metric 1 label:** UX Model
+- **Metric 1 value:** Infinite-scroll "swipe to discover" hairstyle feed
+- **Metric 2 label:** Personalization
+- **Metric 2 value:** AI learns user preferences from swipe behavior
+- **Metric 3 label:** Use Case
+- **Metric 3 value:** Show your barber exactly what you want
+
+### NARRATIVE
+- **Why did this project win / stand out?**
+  Chic Chic solved a surprisingly universal pain point — the gap between what you tell your barber and what you actually get. By generating AI hairstyles directly on the user's own photo (not on a model), it eliminated the "but that won't look the same on me" problem. The TikTok-style infinite-scroll UX felt immediately familiar to Xiaohongshu's user base, and the team nailed the product-market fit for a platform where beauty and personal styling content already thrives.
+
+- **What problem does it solve?**
+  Most people struggle to communicate hairstyle preferences to their barber/stylist. Reference photos show styles on other people's faces and hair textures, leading to mismatched expectations. Chic Chic generates hairstyle variations directly on the user's selfie, creating a visual brief that both the customer and stylist can agree on before a single snip.
+
+- **How is it architected?**
+  Users upload a selfie, which is processed through a face detection and alignment pipeline. A generative AI model then creates hairstyle variations rendered onto the user's actual face. These are served in a swipeable feed; user swipe behavior (like/skip) trains a lightweight recommendation layer that refines future suggestions. The output images can be saved and shown directly to a stylist.
+
+### KEY TAKEAWAYS
+1. **Title:** Solve the communication gap, not the technology gap
+   **Detail:** The core innovation wasn't the AI model — it was recognizing that the real problem is barber-client miscommunication. Technology should serve human communication failures.
+
+2. **Title:** Match UX to platform culture
+   **Detail:** By using a TikTok-style swipe feed instead of a traditional "upload and generate" flow, the product felt native to Xiaohongshu users who already browse beauty content this way.
+
+3. **Title:** Beauty + AI is an underserved goldmine
+   **Detail:** While most hackathon teams chased productivity or developer tools, this team targeted the beauty/lifestyle vertical — perfectly aligned with Xiaohongshu's core audience.
+
+### HACKATHON TIPS
+1. Build for the platform you're demoing on — Xiaohongshu is a beauty/lifestyle community, so beauty-adjacent AI products have a natural advantage.
+2. Use familiar UX patterns (infinite scroll, swipe) rather than inventing new interactions — users shouldn't have to learn your app during a 2-minute demo.
+3. The team name matters! "当理发遇到Token上限" (When haircuts hit the token limit) got laughs and made the project memorable.
+
+---
+
+## FORM 4: SOFTWARE TRACK — 2ND PLACE (软件赛道二等奖)
+
+### PROJECT BASICS
+- **Project Name (English):** Attune — Attention Interface
+- **Project Name (Chinese):** Attune "注意力界面"
+- **One-line tagline (English):** From "humans searching for features" to "features finding humans" — an AI-driven intent-aware interface that reimagines how we interact with software.
+- **One-line tagline (Chinese):** 实现从"人找功能"到"功能找人"，由AI驱动的人机意图协同，探索下一代人机交互边界。
+- **Prize / Award:** 🥈 Software Track 2nd Place (软件赛道二等奖) — ¥30,000
+- **Team Size:** 3
+- **Team Name:** 好好睡觉 (莫少政 / 罗国荣 / 伍海玮)
+- **Build Time:** 48 hours
+- **GitHub URL:** [Not publicly reported]
+- **GitHub Stars:** 0
+- **Hackathon name:** 2026 小红书黑客松巅峰赛
+
+### TECH STACK
+- **AI/ML models or APIs used:** Intent recognition model; attention/context prediction layer
+- **Backend language / framework:** [Not publicly disclosed]
+- **Frontend framework:** [Not publicly disclosed]
+- **Database:** [Not publicly disclosed]
+- **Infrastructure / Cloud:** [Not publicly disclosed]
+- **Other tools:** —
+
+### METRICS
+- **Metric 1 label:** UX Paradigm
+- **Metric 1 value:** Intent-driven (features find user, not user finds features)
+- **Metric 2 label:** Interaction Model
+- **Metric 2 value:** AI-powered human-machine intent collaboration
+- **Metric 3 label:** —
+- **Metric 3 value:** —
+
+### NARRATIVE
+- **Why did this project win / stand out?**
+  Attune challenged a fundamental assumption of software design: that users must navigate menus and search for features. Instead, it proposed an "attention interface" where the AI observes user context and intent, then surfaces relevant functionality proactively. The team articulated this as the next paradigm shift in human-computer interaction — and backed it up with a working demo. During their pitch, they credited AI tools for dramatically accelerating development and Xiaohongshu's community for enabling low-cost user discovery and rapid iteration.
+
+- **What problem does it solve?**
+  Modern software is bloated with features buried in menus, settings panels, and sub-screens. Users waste time hunting for the right tool. Attune flips this model: the interface watches what you're doing and brings relevant controls to you, reducing cognitive load and learning curves.
+
+- **How is it architected?**
+  An intent-recognition layer monitors user actions and context in real-time. A prediction model infers what the user is likely trying to accomplish and surfaces relevant UI elements, commands, or suggestions. The system operates as an overlay/plugin layer that can sit on top of existing applications.
+
+### KEY TAKEAWAYS
+1. **Title:** Challenge fundamental UX assumptions
+   **Detail:** The best hackathon ideas don't add features — they question whether the existing interaction model is the right one at all.
+
+2. **Title:** AI + community = new creation model
+   **Detail:** The team explicitly stated that AI accelerated their development while Xiaohongshu's community helped them find users cheaply — this combination is fundamentally changing how products get built.
+
+3. **Title:** Platform thinking wins over feature thinking
+   **Detail:** Building a "layer" that works on top of existing apps is more scalable and demoable than building a standalone app from scratch.
+
+### HACKATHON TIPS
+1. Think in paradigms, not features — "what if the whole model is wrong?" is a more powerful pitch than "here's a better button."
+2. Build something that can demo on top of apps people already know — it makes the value immediately clear.
+3. Name your concept simply. "Attention Interface" is instantly understandable and quotable by judges.
+
+---
+
+## FORM 5: SOFTWARE TRACK — 3RD PLACE (软件赛道三等奖)
+
+### PROJECT BASICS
+- **Project Name (English):** MonoSlides
+- **Project Name (Chinese):** MonoSlides
+- **One-line tagline (English):** The world's most aesthetically-pleasing AI PPT generator — we built an entire Linux OS inside a browser to make it happen.
+- **One-line tagline (Chinese):** 为了做出世界上审美最好的PPT生成器，我们在浏览器里搓了个本地运行的Linux操作系统。
+- **Prize / Award:** 🥉 Software Track 3rd Place (软件赛道三等奖) — ¥20,000
+- **Team Size:** 2
+- **Team Name:** Time go fishing (薛来 / 张纪翔)
+- **Build Time:** 48 hours
+- **GitHub URL:** [Not publicly reported]
+- **GitHub Stars:** 0
+- **Hackathon name:** 2026 小红书黑客松巅峰赛
+
+### TECH STACK
+- **AI/ML models or APIs used:** AI content + layout generation model for slide design
+- **Backend language / framework:** Linux OS running inside browser (WebAssembly-based)
+- **Frontend framework:** Browser-based
+- **Database:** —
+- **Infrastructure / Cloud:** Runs entirely locally in the browser — no cloud dependency
+- **Other tools:** Custom browser-embedded Linux environment
+
+### METRICS
+- **Metric 1 label:** Architecture
+- **Metric 1 value:** Full Linux OS running locally in the browser
+- **Metric 2 label:** Team Size
+- **Metric 2 value:** 2 people
+- **Metric 3 label:** Goal
+- **Metric 3 value:** "World's best-looking AI PPT generator"
+
+### NARRATIVE
+- **Why did this project win / stand out?**
+  MonoSlides took a wildly over-engineered approach to a common problem — and made it work. Rather than using conventional web APIs, the two-person team embedded an entire Linux operating system inside the browser, giving them access to native-quality rendering tools (like LaTeX, LibreOffice internals) for slide generation. The result was AI-generated presentations with genuinely professional, design-forward aesthetics — not the generic templates most AI tools produce. The sheer technical audacity of running Linux in a browser for slides made it a crowd favorite.
+
+- **What problem does it solve?**
+  AI-generated presentations almost universally look terrible — bland templates, poor typography, inconsistent layouts. MonoSlides targets professionals and students who need slides that look like a human designer made them, without hiring one.
+
+- **How is it architected?**
+  A WebAssembly-based Linux environment runs inside the user's browser, providing access to professional typesetting and rendering tools. The AI layer generates slide content, layout, and styling decisions. Because everything runs locally, there's no cloud dependency — slides render fast and user data stays private.
+
+### KEY TAKEAWAYS
+1. **Title:** Over-engineering can be a feature, not a bug
+   **Detail:** Running Linux in a browser is absurd — but it unlocked rendering quality that no purely web-based approach could match. Sometimes the "crazy" approach is the right one.
+
+2. **Title:** Two people can build impressive things in 48 hours
+   **Detail:** The smallest team in the finals delivered one of the most technically complex projects. Fewer people = faster decisions = more shipping.
+
+3. **Title:** Design quality is a differentiator in AI tools
+   **Detail:** Most AI tools optimize for speed/cost. MonoSlides optimized for aesthetics — an underserved niche where users will pay a premium.
+
+### HACKATHON TIPS
+1. If your technical approach sounds insane, lean into it — "we built a Linux OS in a browser" is the kind of one-liner that wins hackathons.
+2. Two-person teams can move faster than five-person teams. Less coordination overhead = more code output.
+3. Don't try to beat existing AI tools on features — beat them on a single quality dimension (in this case: design aesthetics).
+
+---
+
+## FORM 6: HARDWARE TRACK — 2ND PLACE (硬件赛道二等奖)
+
+### PROJECT BASICS
+- **Project Name (English):** Lucky Calendar Machine
+- **Project Name (Chinese):** 好运日历机
+- **One-line tagline (English):** An AI companion that lives on your desk — a physical device that prints fortunes, plays interactions, and brings the warmth of AI out of your phone and into the real world.
+- **One-line tagline (Chinese):** 把原本停留在手机里的AI陪伴，变成桌面上可看、可玩、可打印、可带走的"实体好物"。
+- **Prize / Award:** 🥈 Hardware Track 2nd Place (硬件赛道二等奖) — ¥30,000
+- **Team Size:** 3
+- **Team Name:** noonwake.ai (吴尚 Shawn / 蒲森林 / 唐美捷)
+- **Build Time:** 48 hours
+- **GitHub URL:** [Not publicly reported]
+- **GitHub Stars:** 0
+- **Hackathon name:** 2026 小红书黑客松巅峰赛
+
+### TECH STACK
+- **AI/ML models or APIs used:** AI fortune/content generation model (likely LLM-based)
+- **Backend language / framework:** [Not publicly disclosed]
+- **Frontend framework:** Embedded display + thermal printer UI
+- **Database:** —
+- **Infrastructure / Cloud:** [Not publicly disclosed]
+- **Other tools:** Thermal printer module; custom enclosure; "cyber fortune telling" (赛博算卦) interface
+
+### METRICS
+- **Metric 1 label:** Output Format
+- **Metric 1 value:** Physical printed fortune cards + on-screen interactions
+- **Metric 2 label:** Concept
+- **Metric 2 value:** AI companion as tangible desktop object
+- **Metric 3 label:** —
+- **Metric 3 value:** —
+
+### NARRATIVE
+- **Why did this project win / stand out?**
+  The Lucky Calendar Machine made AI tangible. While every other project kept AI on a screen, this team built a physical desktop device that prints personalized fortunes, daily affirmations, and interactive content — something you can touch, pin to your wall, or give to a friend. Judges loved the "cyber fortune telling" concept, which resonated deeply with Chinese cultural traditions of daily fortune calendars (日历) while adding an AI twist.
+
+- **What problem does it solve?**
+  AI chatbots and companions are trapped in phones and laptops — they feel ephemeral and forgettable. The Lucky Calendar Machine addresses the desire for AI companionship that has physical presence and creates tangible artifacts (printed cards) that users can collect, display, or share.
+
+- **How is it architected?**
+  An embedded system connects an AI content generation engine (LLM-based) with a small display and a thermal printer. Users interact via physical buttons or touch. The AI generates personalized daily content (fortunes, affirmations, mini-games) which can be displayed on screen or printed as collectible cards. The device connects to WiFi for AI processing.
+
+### KEY TAKEAWAYS
+1. **Title:** Make AI physical
+   **Detail:** A printed card from an AI feels more meaningful than a chat message. Physical output creates emotional weight and shareability that screens cannot.
+
+2. **Title:** Cultural context is a design advantage
+   **Detail:** Mapping "AI fortune telling" onto the Chinese daily calendar tradition (日历) made the product instantly understandable and culturally resonant.
+
+3. **Title:** Desktop companions are an untapped market
+   **Detail:** Between phone apps and full robots, there's a sweet spot for small, simple desk devices that provide ambient AI companionship.
+
+### HACKATHON TIPS
+1. Thermal printers are cheap, hackable, and create "wow" moments — great secret weapon for hardware hackathons.
+2. Map your AI product onto an existing cultural ritual (daily calendar, fortune telling) to make adoption feel natural.
+3. Build something people want to keep on their desk — if it lives past the hackathon, you've found product-market fit.
+
+---
+
+## FORM 7: HARDWARE TRACK — 3RD PLACE (硬件赛道三等奖)
+
+### PROJECT BASICS
+- **Project Name (English):** TRI.ME — Smart Bathroom Arm
+- **Project Name (Chinese):** 吹了么 TRI.ME
+- **One-line tagline (English):** A robotic arm that blow-dries your hair, shaves, and brushes your teeth — giving back your morning routine time in one integrated smart bathroom device.
+- **One-line tagline (Chinese):** 智能浴室黑科技——将吹头发、剃须、刷牙集成在一个机械臂，把时间还给自己。
+- **Prize / Award:** 🥉 Hardware Track 3rd Place (硬件赛道三等奖) — ¥20,000
+- **Team Size:** 5
+- **Team Name:** MVP (张振尧 / 张子豪 / 殷孟浩 / 刘宓 / 代福莹)
+- **Build Time:** 48 hours
+- **GitHub URL:** [Not publicly reported]
+- **GitHub Stars:** 0
+- **Hackathon name:** 2026 小红书黑客松巅峰赛
+
+### TECH STACK
+- **AI/ML models or APIs used:** [Not publicly disclosed — likely computer vision for face/head positioning]
+- **Backend language / framework:** Embedded robotics firmware
+- **Frontend framework:** —
+- **Database:** —
+- **Infrastructure / Cloud:** —
+- **Other tools:** Robotic arm; interchangeable tool heads (blow dryer, shaver, toothbrush)
+
+### METRICS
+- **Metric 1 label:** Functions
+- **Metric 1 value:** 3-in-1 (blow-dry, shave, brush teeth)
+- **Metric 2 label:** Lead Developer
+- **Metric 2 value:** 张振尧 — serial entrepreneur since age 18, multiple robotics competition champion
+- **Metric 3 label:** —
+- **Metric 3 value:** —
+
+### NARRATIVE
+- **Why did this project win / stand out?**
+  TRI.ME was the most audacious hardware project — a robotic arm that autonomously performs three bathroom tasks. Led by 张振尧, a serial entrepreneur and robotics champion who started at 18, the team demonstrated that AI + robotics can tackle mundane daily routines. The name "吹了么" (a play on the food delivery app 饿了么) added humor that made the pitch memorable.
+
+- **What problem does it solve?**
+  Morning bathroom routines (blow-drying, shaving, brushing) consume 15-30 minutes daily. TRI.ME targets busy professionals and people with limited mobility who want to automate these repetitive tasks, freeing up time and effort.
+
+- **How is it architected?**
+  A robotic arm with interchangeable tool heads (blow dryer, electric shaver, toothbrush) uses computer vision to detect face/head position and orientation. The arm executes pre-programmed motion paths adapted to the user's positioning. Tool heads snap on/off for switching between functions.
+
+### KEY TAKEAWAYS
+1. **Title:** Mundane problems = massive markets
+   **Detail:** Everyone brushes their teeth and dries their hair. The most boring problems often have the largest addressable markets.
+
+2. **Title:** Humor in naming creates memorability
+   **Detail:** "吹了么" (a pun on popular app names) made everyone laugh and remember the project — critical in a crowded demo day.
+
+3. **Title:** Serial experience compounds
+   **Detail:** 张振尧's prior robotics competition wins gave his team an unfair advantage in mechanical design speed.
+
+### HACKATHON TIPS
+1. Bring pre-built mechanical components you can adapt — don't try to 3D-print a robotic arm from scratch in 48 hours.
+2. Focus on one polished demo scenario rather than showing all three functions poorly.
+3. A funny name goes a long way in demo day — judges are human too.
+
+---
+
+## FORM 8: SPECIAL UNIT AWARD — "AI Native" (AI原住民特别单元奖)
+
+### PROJECT BASICS
+- **Project Name (English):** NoteRx (薯医)
+- **Project Name (Chinese):** 薯医 NoteRx
+- **One-line tagline (English):** An AI diagnostic tool for Xiaohongshu posts — analyzes your note and tells you exactly why it's not going viral, with actionable fixes.
+- **One-line tagline (Chinese):** 面向小红书创作者的爆款笔记诊断AI智能体——帮你诊断笔记"病因"，开出"药方"。
+- **Prize / Award:** 🏆 "AI Native" Special Unit Award (AI原住民特别单元奖)
+- **Team Size:** 4
+- **Team Name:** Page One (姜睦然 / 吕思彤 / 杨曦哲 / 陈宇夏)
+- **Build Time:** < 24 hours
+- **GitHub URL:** [Not publicly reported]
+- **GitHub Stars:** 0
+- **Hackathon name:** 2026 小红书黑客松巅峰赛
+
+### TECH STACK
+- **AI/ML models or APIs used:** LLM-based content analysis agent; Xiaohongshu engagement pattern recognition
+- **Backend language / framework:** [Not publicly disclosed]
+- **Frontend framework:** [Not publicly disclosed]
+- **Database:** [Not publicly disclosed]
+- **Infrastructure / Cloud:** [Not publicly disclosed]
+- **Other tools:** —
+
+### METRICS
+- **Metric 1 label:** Build Time
+- **Metric 1 value:** < 24 hours (finished in under half the allotted time)
+- **Metric 2 label:** Team Average Age
+- **Metric 2 value:** 13.5 years old (all middle school students)
+- **Metric 3 label:** System Type
+- **Metric 3 value:** Multi-agent diagnostic system
+
+### NARRATIVE
+- **Why did this project win / stand out?**
+  Four middle schoolers, average age 13.5, built a working AI agent system in under 24 hours. The team members were already accomplished in their own right — one teaches millions of people how to use AI on Xiaohongshu, another runs a one-person company, another built an AI English tutor with tens of thousands of users. They understood the Xiaohongshu creator ecosystem from the inside because they ARE the platform's youngest power users. The judges recognized them as true "AI natives" — the first generation that grew up defining their creative process through AI.
+
+- **What problem does it solve?**
+  Xiaohongshu creators pour hours into posts that flop — and they often can't figure out why. NoteRx acts as an "AI doctor" that diagnoses a note's weaknesses (bad title, wrong timing, poor hashtags, weak hook, mismatched visuals) and prescribes specific fixes. It targets the platform's massive creator base who want data-driven content optimization.
+
+- **How is it architected?**
+  The system ingests a Xiaohongshu post (text, images, metadata) and runs it through multiple AI analysis agents — each specialized in a different aspect (title effectiveness, visual appeal, hashtag relevance, engagement prediction). Results are synthesized into a "diagnosis" with prioritized "prescriptions" for improvement.
+
+### KEY TAKEAWAYS
+1. **Title:** The youngest users understand the platform best
+   **Detail:** These 13-year-olds are Xiaohongshu's native users — they intuitively understand what makes content work on the platform better than most adult product managers.
+
+2. **Title:** AI-native generation builds differently
+   **Detail:** These kids don't think of AI as a tool to learn — it's their default creative medium. They built a multi-agent system as naturally as older generations would build a PowerPoint.
+
+3. **Title:** Speed matters more than completeness
+   **Detail:** They finished in half the time and still won an award. Ship fast, iterate later.
+
+### HACKATHON TIPS
+1. Build for the platform you know best — if you're a Xiaohongshu creator, build tools for Xiaohongshu creators.
+2. Agent-based architectures let small teams build complex systems fast — each agent handles one concern.
+3. Don't let age (or lack of a CS degree) stop you — if you understand the problem deeply enough, AI handles the code.
+
+---
+
+## FORM 9: SPECIAL UNIT AWARD — "People's Choice" (黑巅人气王奖)
+
+### PROJECT BASICS
+- **Project Name (English):** Vibethon
+- **Project Name (Chinese):** Vibethon 赛码场
+- **One-line tagline (English):** [Details limited in public reporting — a crowd-favorite project that won the People's Choice award]
+- **One-line tagline (Chinese):** [细节待补充]
+- **Prize / Award:** 🏆 People's Choice Award (黑巅人气王奖)
+- **Team Size:** [Not publicly reported]
+- **Build Time:** 48 hours
+- **GitHub URL:** [Not publicly reported]
+- **GitHub Stars:** 0
+- **Hackathon name:** 2026 小红书黑客松巅峰赛
+
+### TECH STACK
+- **AI/ML models or APIs used:** [Not publicly disclosed]
+- **Backend language / framework:** [Not publicly disclosed]
+- **Frontend framework:** [Not publicly disclosed]
+- **Database:** [Not publicly disclosed]
+- **Infrastructure / Cloud:** [Not publicly disclosed]
+- **Other tools:** —
+
+### METRICS
+- **Metric 1 label:** Award Type
+- **Metric 1 value:** Audience-voted People's Choice
+- **Metric 2 label:** —
+- **Metric 2 value:** —
+
+### NARRATIVE
+- **Why did this project win / stand out?**
+  Vibethon captured the audience's hearts with its energy and presentation. As a people's choice winner, it likely had the strongest live demo and audience engagement. Limited public details are available about the specific product.
+
+- **What problem does it solve?**
+  [Insufficient public information to detail]
+
+- **How is it architected?**
+  [Insufficient public information to detail]
+
+### KEY TAKEAWAYS
+1. **Title:** Crowd energy wins People's Choice
+   **Detail:** Technical excellence matters for jury prizes, but People's Choice goes to the team that creates the most excitement in the room.
+
+### HACKATHON TIPS
+1. For People's Choice awards, optimize your demo for entertainment value — make the audience feel something.
+
+---
+
+## EVENT-LEVEL METADATA (applies to all forms above)
+
+- **Event:** 2026 小红书黑客松巅峰赛 (Xiaohongshu Hackathon Championship 2026)
+- **Dates:** April 7–10, 2026
+- **Venue:** 上海张江科学会堂 / 张江人工智能创新小镇 (Shanghai Zhangjiang Science Hall / Zhangjiang AI Innovation Town)
+- **Organizers:** 小红书 (Xiaohongshu), 张江集团 (Zhangjiang Group), 高瓴创投 (Hillhouse Ventures), 张江人工智能创新小镇
+- **Theme:** "Build in Public — 让创造被看见"
+- **Total Prize Pool:** ¥500,000+ (>50万元)
+- **Participants:** 200 finalists from global pool
+- **Format:** 48-hour closed-door development → Demo Day → Final 10 teams pitch → Awards
+- **Tracks:** Software + Hardware + 5 Special Unit Awards
+- **Demographics:** 60%+ participants born after 2000; youngest participant: 12 years old
+- **Platform Impact:** Hackathon-related content on Xiaohongshu exceeded 100 million total impressions
+- **Key stat:** 110万+ "Build in Public" posts on Xiaohongshu platform; 00后/05后 are the most active contributors
